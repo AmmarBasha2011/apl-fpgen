@@ -1,20 +1,20 @@
 {
-  "name": "fpgen",
-  "package": "fpgen",
-  "version": "1.0.0",
-  "title": "مكتبة fpgen — مكتبة fpgen للغة APL للغة APL",
-  "description": "مكتبة fpgen للغة APL. كلمات عربية للغة APL تلف حزمة fpgen.",
-  "entry": "fpgen_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fpgen"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fpgen"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fpgen"
+ "name": "fpgen",
+ "package": "fpgen",
+ "version": "1.0.0",
+ "title": "مكتبة fpgen للغة APL",
+ "description": "مكتبة fpgen للغة APL. كلمات عربية للغة APL تلف حزمة fpgen.",
+ "entry": "fpgen_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fpgen"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fpgen"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fpgen"
 }
